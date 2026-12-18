@@ -3708,5 +3708,12 @@
   "category": "AI 搜索与研究",
   "pricing": "freemium",
   "description": "证伪AI 是面向 AI 时代的投资研究与阅读平台，在建立确信前先寻找可能推翻观点的反面证据，提供公开信源阅读、财报与数据研究、变化雷达和个人投资框架。"
+ },
+ {
+  "name": "Health Vietnam",
+  "url": "https://healthvietnam.com/zh",
+  "category": "AI 搜索与研究",
+  "pricing": "free",
+  "description": "面向中文等15种语言的免费循证医学指南与健康计算器平台，提供16项 WHO 亚太健康计算器、5套可直接安装的 Agent Skills 与零鉴权远程 MCP 服务（https://healthvietnam.com/mcp）。"
  }
 ]
