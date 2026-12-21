@@ -287,6 +287,7 @@ A curated list of Chinese-friendly AI tools, covering conversation, writing, ima
 - [NexusDesk](https://www.aidet.top) - NexusDesk 是支持私有化部署的开源智能客服平台，串联知识检索、工具调用与工单处理。其核心差异在于 Agent 写操… `🆓 免费`
 - [LangBot](https://langbot.app) - 开源的即时通讯AI机器人平台，一套代码即可将AI应用部署到QQ、企业微信、飞书、钉钉、Discord等主流聊天平台，省去逐… `🆓💰 免费增值`
 - [Playabl | AI游戏](https://playabl.ai) - Playabl是一个AI游戏创作平台，支持通过聊天对话的方式，无需代码即可创建游戏和互动体验。平台涵盖世界杯、体育、益智等… `🆓💰 免费增值`
+- [Seele AI](https://www.seeles.ai/) - 用文字描述玩法生成可玩的游戏，在浏览器里调整关卡并发布分享链接。 `🆓💰 免费增值`
 - [Kimi API 开放平台](https://platform.kimi.com) - Kimi API 开放平台是大模型开放平台，提供 K2。6、K2。5 等多版本模型，内置联网搜索、Excel 分析、代码执… `💰 付费`
 - [零一万物](https://www.01.ai/) - 零一万物是李开复创立的企业级大模型服务商，提供老板AI、投资官AI、销冠AI三类决策类产品，覆盖制造、能源、农业等多行业场… `🆓💰 免费增值`
 - [olud.ai](https://olud.ai) - olud.ai是AI项目与模型索引平台，收录超1万个开源AI项目、350余个AI模型，每小时更新新发布内容，每日更新模型评… `🆓 免费`
