@@ -625,11 +625,12 @@ A curated list of Chinese-friendly AI tools, covering conversation, writing, ima
 
 ## 其他工具
 
-<sub>4 个工具</sub>
+<sub>5 个工具</sub>
 
 - [Updatest](https://updatest.app) - Updatest 是免费的 Mac 应用升级管理工具，可自动扫描本机应用，识别 Homebrew、Mac App Stor… `🆓💰 免费增值`
 - [SolidCraft](https://solidcraft.io) - SolidCraft是用Rust开发的免费开源参数化3D CAD工具，支持桌面端与浏览器端使用，可完成草图绘制、参数化建模… `🆓 免费`
 - [RANKED](https://ranked.id/) - RANKED 是游戏化职业身份管理平台，可将传统静态履历转化为 RPG 风格三维角色卡，直观展示个人等级、工作经历与关键成… `🆓💰 免费增值`
+- [数卡星球](https://shukaplanet.com/) - 对比 ChatGPT Plus、Claude、Gemini 等 AI 订阅在各渠道的价格，附核价日期与公开 API `🆓 免费`
 - [Kept](https://keptinventory.info/) - Kept是一款自托管的家庭物品库存管理工具，可记录物品存放位置、保修期限、采购信息，支持离线扫码查找、生成保险理赔资料，适… `🆓 免费`
 
 ---
