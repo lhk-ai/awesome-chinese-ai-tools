@@ -4,7 +4,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> 一份持续更新的中文 AI 工具清单：覆盖 **529** 个工具、**14** 个使用场景，每个条目都标注官网与计费方式，按热度排序。
+> 一份持续更新的中文 AI 工具清单：覆盖 **530** 个工具、**14** 个使用场景，每个条目都标注官网与计费方式，按热度排序。
 >
 > 清单同步自 [Heooo AI工具导航](https://www.heooo.com/) —— 那边有实时评分、定价明细和可并排查看的[工具对比页](https://www.heooo.com/tools/compare/638-vs-1122)，本仓库只保留最核心的索引信息。
 
@@ -13,7 +13,7 @@ A curated list of Chinese-friendly AI tools, covering conversation, writing, ima
 ## 目录
 
 - [AI 编程与开发](#ai-编程与开发) · 91 个
-- [AI 视频创作](#ai-视频创作) · 61 个
+- [AI 视频创作](#ai-视频创作) · 62 个
 - [AI 图像创作](#ai-图像创作) · 58 个
 - [AI 模型与平台](#ai-模型与平台) · 55 个
 - [AI 对话助手](#ai-对话助手) · 48 个
@@ -129,7 +129,7 @@ A curated list of Chinese-friendly AI tools, covering conversation, writing, ima
 
 ## AI 视频创作
 
-<sub>61 个工具</sub>
+<sub>62 个工具</sub>
 
 - [剪映](https://www.capcut.cn/) - 剪映是集成多项人工智能技术的视频编辑软件，覆盖从素材整理到成品输出的全流程，内置自动字幕、AI配音、智能抠图、一键成片等功… `🆓 免费`
 - [知漫剧](https://aw.jiaxunai.cn/) - 知漫剧（jiaxunai.cn）是专业AI影视制作平台，为短视频博主提供AI剧本生成、智能视频合成、AI短剧一键成片等创作… `🆓💰 免费增值`
@@ -192,6 +192,8 @@ A curated list of Chinese-friendly AI tools, covering conversation, writing, ima
 - [CapCut AI](https://www.capcut.com/ai-tools) - CapCut AI 是字节跳动推出的全能型AI创作工具，整合智能算法与传统剪辑功能，支持文字生成视频、一键修复模糊画质、人… `🆓💰 免费增值`
 - [BeefTV](https://beeftv.app) - BeefTV是一款本地优先的开源轻量化创意工作台，可与AI Agent协作完成视频分镜、角色、场景、镜头制作，支持创作流程… `🆓 免费`
 - [腾讯云智绘](https://zhihui.qq.com) - 腾讯云智绘是面向企业团队的正版营销图片创作工具，内置上亿可商用素材与模板，支持智能抠图、风格转换等AI功能，可将PSD、A… `🆓💰 免费增值`
+
+- [净影 VidTidy](https://vidtidy.cn/) - AI 清理自有/已授权素材的中文工具站：视频字幕/水印区域擦除、高清修复、文案提取、AI 图片/视频鉴伪痕迹参考、老照片修复与证件照换底，注册送 50 积分。 `🆓💰 免费增值`
 
 ## AI 图像创作
 
