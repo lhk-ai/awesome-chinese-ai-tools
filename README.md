@@ -563,6 +563,7 @@ A curated list of Chinese-friendly AI tools, covering conversation, writing, ima
 - [GROOVY](https://www.gogroovy.ai/) - GROOVY 是统一运行的 AI 操作系统，打通聊天、邮件、代码三类工作场景，共享同一套智能体、记忆与规则，支持本地或自托… `🆓💰 免费增值`
 
 - [证伪AI / DisconfirmAI](https://disconfirmai.com/zh) - 面向投资研究的 AI 平台，在建立确信前先找可能推翻观点的反面证据，含公开信源阅读、财报研究与变化雷达 `🆓💰 免费增值`
+- [山羊胡导航 58q8](https://www.58q8.com/cn-direct?utm_source=lhk-awesome-chinese-ai-tools&utm_medium=referral&utm_campaign=batch1) - 按工作场景找 AI 工具，付费前核免费额度、水印、商用与国内直连 `🆓 免费`
 
 ## AI 数据分析
 
