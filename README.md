@@ -4,7 +4,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> 一份持续更新的中文 AI 工具清单：覆盖 **529** 个工具、**14** 个使用场景，每个条目都标注官网与计费方式，按热度排序。
+> 一份持续更新的中文 AI 工具清单：覆盖 **530** 个工具、**14** 个使用场景，每个条目都标注官网与计费方式，按热度排序。
 >
 > 清单同步自 [Heooo AI工具导航](https://www.heooo.com/) —— 那边有实时评分、定价明细和可并排查看的[工具对比页](https://www.heooo.com/tools/compare/638-vs-1122)，本仓库只保留最核心的索引信息。
 
@@ -16,7 +16,7 @@ A curated list of Chinese-friendly AI tools, covering conversation, writing, ima
 - [AI 视频创作](#ai-视频创作) · 61 个
 - [AI 图像创作](#ai-图像创作) · 58 个
 - [AI 模型与平台](#ai-模型与平台) · 55 个
-- [AI 对话助手](#ai-对话助手) · 48 个
+- [AI 对话助手](#ai-对话助手) · 49 个
 - [AI 音频与音乐](#ai-音频与音乐) · 42 个
 - [AI 办公与文档](#ai-办公与文档) · 41 个
 - [AI 营销与增长](#ai-营销与增长) · 34 个
@@ -318,7 +318,7 @@ A curated list of Chinese-friendly AI tools, covering conversation, writing, ima
 
 ## AI 对话助手
 
-<sub>48 个工具</sub>
+<sub>49 个工具</sub>
 
 - [豆包](https://www.doubao.com) - 豆包是字节跳动推出的国产AI对话助手，支持文本创作、代码编写、多语种翻译，内置PPT生成、文生图快捷指令，适合需要快速整理… `🆓 免费`
 - [千问](https://www.qianwen.com/) - 千问是阿里巴巴推出的全能型AI对话助手，支持日常问答、文案撰写、代码查错、多语言翻译、AI生图、PPT创作、文档处理、音视… `🆓 免费`
@@ -338,6 +338,7 @@ A curated list of Chinese-friendly AI tools, covering conversation, writing, ima
 - [MiniMax ABAB 6.5](https://www.minimax.io/) - MiniMax ABAB 6。5 是集成多类AI能力的产品平台，搭载M2。7文本模型，可处理复杂Excel、Word、PP… `🆓💰 免费增值`
 - [通义千问](https://qwen.ai) - 通义千问是阿里云推出的免费通用AI助手，基于自研Qwen系列大模型，打开网页就能用，不用复杂配置，能帮普通用户处理文字创作… `🆓 免费`
 - [LearnBuddy](https://learningbuddy.tencent.com/) - 腾讯出品的AI自主学习平台LearnBuddy，提供专家分身1对1陪伴，生成专属课程并记忆学习进度，越用越懂你。平台无缝连… `🆓💰 免费增值`
+- [高斯课堂（ai-teacher.me）](https://ai-teacher.me/) - 面向初中数学与几何的互动式一对一 AI 讲题，结合语音讲解、板书分步推导和动态几何图形，可在同一道题上继续追问 `🆓 免费试用`
 - [Waylight for macOS](https://www.waylight.ai/) - Waylight for macOS 是运行在苹果电脑本地的智能办公助手，可自动记录用户浏览的网页、参与的会议和查看的文档… `🆓 免费`
 - [LyzrGPT](https://studio.lyzr.ai/auth/sign-up/) - LyzrGPT 是网页端低代码 AI 应用搭建平台，通过拖拽节点拼接业务逻辑，集中管理提示词，对接各类数据源与外部接口，兼… `🆓💰 免费增值`
 - [华灯 · RikkaHub Plus](https://rikkahub.luoca.cn) - 华灯·RikkaHub Plus是安卓原生AI角色扮演聊天客户端，无需部署容器即可使用。支持无损导入酒馆角色卡与世界书，兼… `🆓 免费`

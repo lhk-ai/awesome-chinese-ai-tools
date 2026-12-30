@@ -931,6 +931,13 @@
   "description": "腾讯出品的AI自主学习平台LearnBuddy，提供专家分身1对1陪伴，生成专属课程并记忆学习进度，越用越懂你。平台无缝连接腾讯文档、企业微信、会议、邮箱等生态工具，支持任务分发与成果沉淀，助力校园与"
  },
  {
+  "name": "高斯课堂（ai-teacher.me）",
+  "url": "https://ai-teacher.me/",
+  "category": "AI 对话助手",
+  "pricing": "freemium",
+  "description": "面向初中数学与几何的互动式一对一 AI 讲题，结合语音讲解、板书分步推导和动态几何图形，可在同一道题上继续追问。"
+ },
+ {
   "name": "Lifemap - Find Your Purpose",
   "url": "https://www.thelifemap.xyz/",
   "category": "AI 对话助手",
