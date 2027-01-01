@@ -315,6 +315,7 @@ A curated list of Chinese-friendly AI tools, covering conversation, writing, ima
 - [Haystack](https://haystack.deepset.ai) - Haystack 是开源大模型应用编排框架，将检索、推理、记忆、工具调用拆成独立可调试的模块化组件，兼容主流大模型与向量数… `🆓 免费`
 - [Genkit](https://genkit.dev) - Genkit是谷歌推出的开源AI应用开发框架，支持TypeScript、Go、Python、Dart四种语言，可快速搭建能… `🆓 免费`
 - [Dawiso AI Context Layer](https://www.dawiso.com/context-layer) - Dawiso AI Context Layer 是为 AI 代理提供统一治理数据上下文的工具，可整合分散的数据目录、业务术… `🆓💰 免费增值`
+- [SuperToken](https://supertoken.id/) - 预付费多模型 AI API 网关，兼容 OpenAI/Anthropic 接口，支持 USDC 充值 `💰 付费`
 
 ## AI 对话助手
 
